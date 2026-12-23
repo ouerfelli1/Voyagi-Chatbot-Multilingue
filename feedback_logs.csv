@@ -1,0 +1,5 @@
+﻿query,response,meta,feedback
+Je cherche un vol pour Paris demain.,Bien noté pour votre demande (recherche_vol) concernant Paris (demain). Nos offres au départ de Tunis sont disponibles dès 490 TND.,Langue: FR | Intention: recherche_vol | LOC: Paris | DATE: demain | Latence: 0.188s,J'aime
+Chnowa a7wel el ta9s fi Istanbul?,"Samahni, ena n3awen ken fi omour el safar wel re7let.",Langue: TN_LAT | Filtre: HORS-VOYAGE | Latence: 0.053s,Je n'aime pas
+بقداش صرف الأورو بالدينار التونسي اليوم؟,صرف الأورو اليوم 1 أورو = 3.385 دينار تونسي (500 دينار يجيبو تقريباً 147.71 أورو).,Langue: TN_AR | Intention: taux_change | LOC: None | DATE: None | Latence: 1.071s,J'aime
+Donne-moi la recette du couscous tunisien.,"Désolé, je suis un assistant spécialisé uniquement dans les voyages et le tourisme.",Langue: FR | Filtre: HORS-VOYAGE | Latence: 0.054s,J'aime
